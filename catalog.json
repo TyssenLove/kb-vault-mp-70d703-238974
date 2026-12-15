@@ -1,5 +1,30 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:05:09.841Z",
-  "entries": []
+  "updatedAt": "2026-12-15T13:06:49.567Z",
+  "entries": [
+    {
+      "sourceId": "src-f42632ef7682e843e91e184a",
+      "title": "撇嘴表情分享",
+      "category": "other",
+      "categoryLabel": "其他收藏",
+      "platform": "note",
+      "author": "微信好友-70d7",
+      "sourceUrl": null,
+      "summary": "这是一条仅包含“撇嘴”表情的分享内容。正文未提供更多文字信息。",
+      "tags": [
+        "撇嘴",
+        "表情",
+        "情绪表达"
+      ],
+      "notePath": "notes/other/2026-12-15-撇嘴表情分享-e91e184a.md",
+      "importedAt": "2026-12-15T13:06:49.563Z",
+      "hasTranscript": false,
+      "hasOcr": false,
+      "hasBody": true,
+      "contentType": "note",
+      "topics": [
+        "思维方法与认知"
+      ]
+    }
+  ]
 }
